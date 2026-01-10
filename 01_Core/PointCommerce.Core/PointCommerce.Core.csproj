@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <!-- Native AOT uyumluluğu için -->
+    <PublishAot>false</PublishAot>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <!-- .NET 10 özellikleri -->
+    <EnableSGen>true</EnableSGen>
+  </PropertyGroup>
+
+</Project>
